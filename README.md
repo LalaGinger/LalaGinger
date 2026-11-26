@@ -113,4 +113,10 @@ Segurança incorporada ao ciclo de desenvolvimento, com foco em identidade digit
 
 ## 05 / Connect
 
-<p align="center"><a href="https://github.com/LalaGinger">GitHub / LalaGinger</a> · Brazil</p>
+<p align="center">
+  <a href="https://www.linkedin.com/in/laysla-maximiano/">LinkedIn</a> &nbsp; / &nbsp;
+  <a href="mailto:layslatamiris72@gmail.com">Email</a> &nbsp; / &nbsp;
+  <a href="https://github.com/LalaGinger">GitHub</a>
+</p>
+
+<p align="center"><sub>Brazil · Software Engineering · Design · Cybersecurity</sub></p>
