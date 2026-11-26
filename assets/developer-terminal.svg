@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="212" viewBox="0 0 900 212" role="img" aria-labelledby="title desc">
+<title id="title">Laysla Maximiano — Full Stack Developer</title><desc id="desc">Animated terminal displaying the developer's focus on software engineering, design and cybersecurity.</desc>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#111827"/><stop offset="1" stop-color="#201a2e"/></linearGradient></defs>
+<rect x="1" y="1" width="898" height="210" rx="14" fill="url(#bg)" stroke="#594462"/>
+<path d="M1 37H899" stroke="#40354b"/><circle cx="22" cy="19" r="5" fill="#e68a86"/><circle cx="39" cy="19" r="5" fill="#e9bd80"/><circle cx="56" cy="19" r="5" fill="#79c5a3"/>
+<text x="450" y="23" fill="#a5a0b1" font-family="monospace" font-size="12" text-anchor="middle">~/portfolio — developer.ts</text>
+<g font-family="monospace">
+<text x="26" y="68" fill="#b4a4ee" font-size="15">const <tspan fill="#e8e5ed">developer</tspan> = {</text>
+<text x="47" y="96" fill="#b8b4c7" font-size="15">name: <tspan fill="#f5b692">"Laysla Maximiano"</tspan>,</text>
+<text x="47" y="124" fill="#b8b4c7" font-size="15">role: <tspan fill="#a2ddc5">"Full Stack Developer"</tspan>,</text>
+<text x="47" y="152" fill="#b8b4c7" font-size="15">focus: <tspan fill="#d3b8f8">["Engineering", "Design", "Cybersecurity"]</tspan></text>
+<text x="26" y="180" fill="#b4a4ee" font-size="15">};</text><rect x="49" y="167" width="8" height="16" rx="1" fill="#f5b692"><animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;0.45;0.5;0.95;1" dur="1.4s" repeatCount="indefinite"/></rect>
+</g></svg>
