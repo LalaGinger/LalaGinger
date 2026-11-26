@@ -10,14 +10,15 @@ Desenvolvedora com experiência em sistemas institucionais de segurança públic
 
 | Area | Technologies & Practices |
 | --- | --- |
-| Programming Languages | TypeScript · JavaScript · Python · Java · SQL |
-| Frontend Engineering | React · HTML5 · CSS3 · Tailwind CSS · Vite · React Router · Recharts |
-| Backend & APIs | FastAPI · Uvicorn · REST APIs · SQLAlchemy · Alembic |
-| Databases | PostgreSQL · Relational Modeling · SQL |
-| Security & Identity | Keycloak · OAuth 2.0 · OpenID Connect · JWT · RBAC |
-| Development & Tooling | Git · GitHub · Docker · ESLint · npm |
-| Geospatial & Data Visualization | Leaflet · OpenStreetMap · Recharts |
-| Software Engineering | API Contracts · Modular Architecture · Accessibility · Responsive Design · Audit Trails |
+| Programming Languages | TypeScript · JavaScript (ES6+) · Python · Java · SQL |
+| Frontend Engineering | React · HTML5 · CSS3 · Tailwind CSS · Vite · React Router · shadcn/ui · Radix UI |
+| Mobile Development | React Native |
+| Backend & APIs | Node.js · FastAPI · Uvicorn · REST APIs · Axios · SQLAlchemy · Alembic |
+| Databases & Persistence | PostgreSQL · Relational Modeling · SQL · ORM · Database Migrations |
+| Security & Identity | Keycloak · OAuth 2.0 · OpenID Connect · JWT · RBAC · Audit Logging |
+| Development & Tooling | Git · GitHub · Docker · ESLint · npm · VS Code |
+| Geospatial & Data Visualization | Leaflet · React Leaflet · OpenStreetMap · Recharts |
+| Software Engineering | Modular Architecture · API Contracts · Data Validation · Error Handling · Accessibility · Responsive Design · Server-side Pagination · Technical Documentation |
 
 ## Featured Projects
 
