@@ -53,20 +53,20 @@ Minha atuação conecta engenharia de software, design e cybersecurity. Desenvol
 
 ## 03 / Selected work
 
-### [Police Operations Module](https://github.com/LalaGinger/Police-operations-module)
+### [Police Operations Module](https://github.com/LalaGinger/police-operations-module)
 
 **Institutional software · Engineering case study**
 
 Estudo de caso sobre minha atuação no desenvolvimento de um sistema institucional da Polícia Militar de Mato Grosso: arquitetura, fluxos operacionais, integração de serviços, autenticação e privacidade.
 
 <p align="center">
-<a href="https://github.com/LalaGinger/Police-operations-module"><img src="https://raw.githubusercontent.com/LalaGinger/Police-operations-module/main/assets/screenshots/homepage_mop.png" width="48%" alt="Protótipo fictício da seleção de fluxo"></a>
-<a href="https://github.com/LalaGinger/Police-operations-module"><img src="https://raw.githubusercontent.com/LalaGinger/Police-operations-module/main/assets/screenshots/relatorio_mop.png" width="48%" alt="Protótipo fictício da listagem"></a>
+<a href="https://github.com/LalaGinger/police-operations-module"><img src="https://raw.githubusercontent.com/LalaGinger/police-operations-module/main/assets/screenshots/homepage_mop.png" width="48%" alt="Protótipo fictício da seleção de fluxo"></a>
+<a href="https://github.com/LalaGinger/police-operations-module"><img src="https://raw.githubusercontent.com/LalaGinger/police-operations-module/main/assets/screenshots/relatorio_mop.png" width="48%" alt="Protótipo fictício da listagem"></a>
 </p>
 
 `React` `TypeScript` `System Integration` `Access Control` `Architecture`
 
-[Explore the case study →](https://github.com/LalaGinger/Police-operations-module)
+[Explore the case study →](https://github.com/LalaGinger/police-operations-module)
 
 <sub>Portfólio documental com protótipos fictícios, sem código institucional ou dados operacionais.</sub>
 
@@ -75,13 +75,13 @@ Estudo de caso sobre minha atuação no desenvolvimento de um sistema institucio
 <table>
 <tr>
 <td width="50%" valign="top">
-<h3><a href="https://github.com/LalaGinger/Desaparecidos-PJC">Desaparecidos — PJC</a></h3>
+<h3><a href="https://github.com/LalaGinger/missing-persons-platform">Desaparecidos — PJC</a></h3>
 <p><strong>Public information platform</strong></p>
 <p>Consulta de pessoas desaparecidas, integração REST, paginação e formulários.</p>
 <code>React</code> <code>REST API</code> <code>Docker</code>
 </td>
 <td width="50%" valign="top">
-<h3><a href="https://github.com/LalaGinger/Site_Epora_ArqeUrb">Arqurb</a></h3>
+<h3><a href="https://github.com/LalaGinger/arqurb-geospatial-platform">Arqurb</a></h3>
 <p><strong>Geospatial research platform</strong></p>
 <p>Portal acadêmico de arquitetura e urbanismo com mapas interativos e georreferenciamento.</p>
 <code>TypeScript</code> <code>Leaflet</code> <code>UI/UX</code>
@@ -89,7 +89,7 @@ Estudo de caso sobre minha atuação no desenvolvimento de um sistema institucio
 </tr>
 </table>
 
-**[Technical Research — Git & GitHub](https://github.com/LalaGinger/artigo-integracao-vscode-github)** · Pesquisa acadêmica sobre versionamento, colaboração e práticas de segurança.
+**[Technical Research — Git & GitHub](https://github.com/LalaGinger/git-github-integration-research)** · Pesquisa acadêmica sobre versionamento, colaboração e práticas de segurança.
 
 ## 04 / Cybersecurity
 
