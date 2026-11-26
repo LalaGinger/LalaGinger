@@ -6,15 +6,18 @@ Desenvolvedora com experiência em sistemas institucionais de segurança públic
 
 *Software developer with experience in public-sector applications, frontend engineering, API integration and secure software design.*
 
-## Tech Stack
+## Technical Skills
 
-| Area | Technologies |
+| Area | Technologies & Practices |
 | --- | --- |
-| Frontend | React · TypeScript · JavaScript · Tailwind CSS · Vite |
-| Backend & Database | Python · FastAPI · SQLAlchemy · PostgreSQL |
-| Integration & Security | REST APIs · Axios · Keycloak · RBAC |
-| Development Tools | Git · GitHub · Docker · ESLint |
-| Geospatial | Leaflet · OpenStreetMap |
+| Programming Languages | TypeScript · JavaScript · Python · Java · SQL |
+| Frontend Engineering | React · HTML5 · CSS3 · Tailwind CSS · Vite · React Router · Recharts |
+| Backend & APIs | FastAPI · Uvicorn · REST APIs · SQLAlchemy · Alembic |
+| Databases | PostgreSQL · Relational Modeling · SQL |
+| Security & Identity | Keycloak · OAuth 2.0 · OpenID Connect · JWT · RBAC |
+| Development & Tooling | Git · GitHub · Docker · ESLint · npm |
+| Geospatial & Data Visualization | Leaflet · OpenStreetMap · Recharts |
+| Software Engineering | API Contracts · Modular Architecture · Accessibility · Responsive Design · Audit Trails |
 
 ## Featured Projects
 
