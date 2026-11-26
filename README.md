@@ -10,25 +10,17 @@
 
 ## 01 / About me
 
-> **Entre lógica, criatividade e segurança, desenvolvo tecnologia com propósito.**
+**Full Stack Developer** · Formação em Ciência da Computação — Bacharelado
 
-Sou desenvolvedora Full Stack, concluinte do bacharelado em Ciência da Computação (2026). Minha trajetória combina raciocínio analítico, criatividade e curiosidade técnica, com experiência no desenvolvimento de aplicações web e mobile, integração de sistemas e implementação de soluções para problemas complexos.
+> **Transformo complexidade em software funcional, intuitivo e seguro.**
 
-Gosto de compreender o software como um todo: da modelagem dos dados e arquitetura das APIs à identidade visual, usabilidade e segurança da aplicação. Tenho interesse especial em engenharia de software, UI/UX Design e Cybersecurity, áreas que me permitem unir precisão técnica, pensamento crítico e sensibilidade visual.
+Minha atuação conecta engenharia de software, design e cybersecurity. Desenvolvo aplicações web e mobile, estruturo integrações e traduzo regras de negócio em soluções digitais, conciliando qualidade de código, arquitetura, experiência do usuário e proteção de dados.
 
-*I bring together software engineering, creativity and security to build intuitive, maintainable and reliable digital experiences.*
+*From system architecture to user experience — engineering with purpose, clarity and security.*
 
 <p align="center">
   <img src="./assets/core-competencies.svg" alt="Engineering: architecture, web, mobile and APIs. Design: UI/UX, prototyping, design systems and accessibility. Cybersecurity: identity, access control, privacy and audit." width="100%">
 </p>
-
-```typescript
-const mindset = {
-  approach: ["Analytical thinking", "Creative problem-solving"],
-  priorities: ["Clean code", "User experience", "Security"],
-  philosophy: "Never stop learning, never stop building."
-};
-```
 
 ## 02 / Selected work
 
@@ -113,13 +105,13 @@ Docker · Kubernetes · Linux · GitHub Actions · CI/CD · Git · GitHub · Jes
 
 > Security is a design decision, not an afterthought.
 
-Segurança incorporada ao desenvolvimento, da identidade digital à proteção dos dados, com conhecimentos complementados por práticas de laboratório.
+Segurança incorporada ao ciclo de desenvolvimento, com foco em identidade digital, controle de acesso, proteção de dados e avaliação de segurança em ambientes autorizados.
 
 | Focus | Practices |
 | --- | --- |
 | Application Security | Autenticação, autorização, proteção de rotas, menor privilégio e validação de dados |
 | Identity & Access | Keycloak · OAuth 2.0 · OpenID Connect · JWT · RBAC |
-| Security Assessment | Fundamentos de ethical hacking, reconhecimento de redes e testes autorizados |
+| Security Assessment | Ethical hacking, reconhecimento de redes e testes em laboratório autorizado |
 | Security Tooling | Kali Linux · Nmap · Metasploit |
 | Data Protection | Audit Logging · rastreabilidade · privacidade por design |
 
@@ -129,4 +121,4 @@ Segurança incorporada ao desenvolvimento, da identidade digital à proteção d
   <img src="./assets/engineering-signature.svg" alt="Build with purpose. Design with clarity. Secure by design." width="100%">
 </p>
 
-<p align="center"><sub>Brazil · Open to software development opportunities</sub></p>
+<p align="center"><sub>Brazil · Software Engineering · Design · Cybersecurity</sub></p>
