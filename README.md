@@ -10,17 +10,25 @@
 
 ## 01 / About me
 
-Desenvolvedora Full Stack com experiência em sistemas institucionais de segurança pública na Polícia Militar de Mato Grosso. Atuo na integração de aplicações e serviços, implementação de regras de negócio e desenvolvimento de interfaces, conectando arquitetura, usabilidade e segurança.
+> **Entre lógica, criatividade e segurança, desenvolvo tecnologia com propósito.**
 
-*Building software at the intersection of engineering, user-centered design and cybersecurity.*
+Sou desenvolvedora Full Stack, concluinte do bacharelado em Ciência da Computação (2026). Minha trajetória combina raciocínio analítico, criatividade e curiosidade técnica, com experiência no desenvolvimento de aplicações web e mobile, integração de sistemas e implementação de soluções para problemas complexos.
 
-<table>
-<tr>
-<td width="33%" valign="top"><strong>01 — Engineering</strong><br><br>Aplicações web e mobile, APIs, arquitetura modular e integração de sistemas.</td>
-<td width="33%" valign="top"><strong>02 — Design</strong><br><br>UI/UX, prototipação, design systems, acessibilidade e interfaces responsivas.</td>
-<td width="33%" valign="top"><strong>03 — Security</strong><br><br>Identidade digital, controle de acesso, auditoria e proteção de dados.</td>
-</tr>
-</table>
+Gosto de compreender o software como um todo: da modelagem dos dados e arquitetura das APIs à identidade visual, usabilidade e segurança da aplicação. Tenho interesse especial em engenharia de software, UI/UX Design e Cybersecurity, áreas que me permitem unir precisão técnica, pensamento crítico e sensibilidade visual.
+
+*I bring together software engineering, creativity and security to build intuitive, maintainable and reliable digital experiences.*
+
+<p align="center">
+  <img src="./assets/core-competencies.svg" alt="Engineering: architecture, web, mobile and APIs. Design: UI/UX, prototyping, design systems and accessibility. Cybersecurity: identity, access control, privacy and audit." width="100%">
+</p>
+
+```typescript
+const mindset = {
+  approach: ["Analytical thinking", "Creative problem-solving"],
+  priorities: ["Clean code", "User experience", "Security"],
+  philosophy: "Never stop learning, never stop building."
+};
+```
 
 ## 02 / Selected work
 
@@ -28,7 +36,7 @@ Desenvolvedora Full Stack com experiência em sistemas institucionais de seguran
 
 **Institutional software · Engineering case study**
 
-Estudo de caso sobre minha atuação no desenvolvimento de um sistema institucional de segurança pública: arquitetura, fluxos operacionais, integração de serviços, autenticação e privacidade.
+Estudo de caso sobre minha atuação no desenvolvimento de um sistema institucional da Polícia Militar de Mato Grosso: arquitetura, fluxos operacionais, integração de serviços, autenticação e privacidade.
 
 <p align="center">
 <a href="https://github.com/LalaGinger/Police-operations-module"><img src="https://raw.githubusercontent.com/LalaGinger/Police-operations-module/main/assets/screenshots/homepage_mop.png" width="48%" alt="Protótipo fictício da seleção de fluxo"></a>
@@ -63,6 +71,8 @@ Estudo de caso sobre minha atuação no desenvolvimento de um sistema institucio
 **[Technical Research — Git & GitHub](https://github.com/LalaGinger/artigo-integracao-vscode-github)** · Pesquisa acadêmica sobre versionamento, colaboração e práticas de segurança.
 
 ## 03 / Technical toolkit
+
+> From application architecture to the details that make a product work.
 
 ### Languages
 <img src="https://skillicons.dev/icons?i=ts,js,python,java,bash&amp;perline=9" alt="Technology icons">
@@ -100,6 +110,8 @@ Docker · Kubernetes · Linux · GitHub Actions · CI/CD · Git · GitHub · Jes
 </details>
 
 ## 04 / Cybersecurity
+
+> Security is a design decision, not an afterthought.
 
 Segurança incorporada ao desenvolvimento, da identidade digital à proteção dos dados, com conhecimentos complementados por práticas de laboratório.
 
