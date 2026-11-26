@@ -54,7 +54,9 @@ Conhecimentos em segurança de aplicações, controle de acesso e proteção de 
 
 ## 05 / Engineering & Design
 
-> Build with purpose. Design with clarity. Secure by design.
+<p align="center">
+  <img src="./assets/engineering-signature.svg" alt="Build with purpose. Design with clarity. Secure by design." width="100%">
+</p>
 
 Valorizo arquitetura sustentável, interfaces intuitivas, documentação técnica e segurança incorporada ao desenvolvimento.
 
