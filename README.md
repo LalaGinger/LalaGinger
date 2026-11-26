@@ -10,13 +10,15 @@ Desenvolvedora com experiência em sistemas institucionais de segurança públic
 
 | Area | Technologies & Practices |
 | --- | --- |
-| Programming Languages | TypeScript · JavaScript (ES6+) · Python · Java · SQL |
-| Frontend Engineering | React · HTML5 · CSS3 · Tailwind CSS · Vite · React Router · shadcn/ui · Radix UI |
+| Programming Languages | TypeScript · JavaScript (ES6+) · Python · Java · SQL · Bash |
+| Frontend Engineering | React · Next.js · HTML5 · CSS3 · Tailwind CSS · Vite · React Router · shadcn/ui · Radix UI |
 | Mobile Development | React Native |
-| Backend & APIs | Node.js · FastAPI · Uvicorn · REST APIs · Axios · SQLAlchemy · Alembic |
-| Databases & Persistence | PostgreSQL · Relational Modeling · SQL · ORM · Database Migrations |
+| Backend & APIs | Node.js · Express.js · NestJS · Spring Boot · FastAPI · Uvicorn · REST APIs · Axios · Swagger / OpenAPI |
+| Databases & Persistence | PostgreSQL · MySQL · MongoDB · Redis · SQLAlchemy · Alembic · ORM · Relational Modeling · Database Migrations |
 | Security & Identity | Keycloak · OAuth 2.0 · OpenID Connect · JWT · RBAC · Audit Logging |
-| Development & Tooling | Git · GitHub · Docker · ESLint · npm · VS Code |
+| DevOps & Infrastructure | Docker · Kubernetes · GitHub Actions · CI/CD · Linux |
+| Testing & Code Quality | Jest · Pytest · ESLint · Unit & Integration Testing |
+| Development Tools | Git · GitHub · npm · VS Code |
 | Geospatial & Data Visualization | Leaflet · React Leaflet · OpenStreetMap · Recharts |
 | Software Engineering | Modular Architecture · API Contracts · Data Validation · Error Handling · Accessibility · Responsive Design · Server-side Pagination · Technical Documentation |
 
