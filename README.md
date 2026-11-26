@@ -3,14 +3,15 @@
 </p>
 
 <h1 align="center">Laysla Maximiano</h1>
-<p align="center"><strong>Full Stack Developer</strong><br>Software Engineering · UI/UX Design · Cybersecurity</p>
-<p align="center"><a href="#02--selected-work">Projects</a> · <a href="#03--technical-toolkit">Tech Stack</a> · <a href="#04--cybersecurity">Cybersecurity</a></p>
+<p align="center"><strong>Full Stack Developer</strong> &nbsp; / &nbsp; Computer Science</p>
+<p align="center"><code>software.engineering</code> &nbsp; <code>ui.ux</code> &nbsp; <code>cybersecurity</code></p>
+<p align="center"><a href="#03--selected-work">Projects</a> · <a href="#02--technical-toolkit">Tech Stack</a> · <a href="#04--cybersecurity">Cybersecurity</a></p>
 
 ---
 
 ## 01 / About me
 
-**Full Stack Developer** · Formação em Ciência da Computação — Bacharelado
+**Full Stack Developer** · Ciência da Computação — Bacharelado
 
 > **Transformo complexidade em software funcional, intuitivo e seguro.**
 
@@ -22,7 +23,29 @@ Minha atuação conecta engenharia de software, design e cybersecurity. Desenvol
   <img src="./assets/core-competencies.svg" alt="Engineering: architecture, web, mobile and APIs. Design: UI/UX, prototyping, design systems and accessibility. Cybersecurity: identity, access control, privacy and audit." width="100%">
 </p>
 
-## 02 / Selected work
+## 02 / Technical toolkit
+
+> From application architecture to the details that make a product work.
+
+<table>
+<tr><td width="29%" valign="middle"><code>01</code><br><strong>Languages</strong></td><td width="71%" valign="top"><img src="https://skillicons.dev/icons?i=ts,js,python,java,bash&amp;perline=8" alt="Languages icons" height="36"><br><sub>TypeScript · JavaScript (ES6+) · Python · Java · SQL · Bash</sub></td></tr>
+<tr><td width="29%" valign="middle"><code>02</code><br><strong>Web &amp; mobile</strong></td><td width="71%" valign="top"><img src="https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind,vite&amp;perline=8" alt="Web &amp; mobile icons" height="36"><br><sub>React · Next.js · React Native · HTML5 · CSS3 · Tailwind CSS · Vite · React Router · shadcn/ui · Radix UI</sub></td></tr>
+<tr><td width="29%" valign="middle"><code>03</code><br><strong>Backend &amp; APIs</strong></td><td width="71%" valign="top"><img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,spring,fastapi&amp;perline=8" alt="Backend &amp; APIs icons" height="36"><br><sub>Node.js · Express.js · NestJS · Spring Boot · FastAPI · Uvicorn · REST APIs · Axios · Swagger / OpenAPI</sub></td></tr>
+<tr><td width="29%" valign="middle"><code>04</code><br><strong>Data &amp; persistence</strong></td><td width="71%" valign="top"><img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis&amp;perline=8" alt="Data &amp; persistence icons" height="36"><br><sub>PostgreSQL · MySQL · MongoDB · Redis · SQLAlchemy · Alembic · ORM · Relational Modeling · Database Migrations</sub></td></tr>
+<tr><td width="29%" valign="middle"><code>05</code><br><strong>Infrastructure &amp; quality</strong></td><td width="71%" valign="top"><img src="https://skillicons.dev/icons?i=docker,kubernetes,linux,githubactions,git,jest&amp;perline=8" alt="Infrastructure &amp; quality icons" height="36"><br><sub>Docker · Kubernetes · Linux · GitHub Actions · CI/CD · Git · GitHub · Jest · Pytest · ESLint · Unit &amp; Integration Testing</sub></td></tr>
+</table>
+
+<details>
+<summary><strong>More tools & engineering practices</strong></summary>
+
+- **Design:** UI/UX · Interface Prototyping · Design Systems · Component-driven Design · Responsive Design · Accessibility
+- **Software engineering:** Modular Architecture · API Contracts · Data Validation · Error Handling · Server-side Pagination · Technical Documentation
+- **Geospatial & visualization:** Leaflet · React Leaflet · OpenStreetMap · Recharts
+- **Tooling:** npm · VS Code
+
+</details>
+
+## 03 / Selected work
 
 ### [Police Operations Module](https://github.com/LalaGinger/Police-operations-module)
 
@@ -61,45 +84,6 @@ Estudo de caso sobre minha atuação no desenvolvimento de um sistema institucio
 </table>
 
 **[Technical Research — Git & GitHub](https://github.com/LalaGinger/artigo-integracao-vscode-github)** · Pesquisa acadêmica sobre versionamento, colaboração e práticas de segurança.
-
-## 03 / Technical toolkit
-
-> From application architecture to the details that make a product work.
-
-### Languages
-<img src="https://skillicons.dev/icons?i=ts,js,python,java,bash&amp;perline=9" alt="Technology icons">
-
-TypeScript · JavaScript (ES6+) · Python · Java · SQL · Bash
-
-### Web, mobile & design
-<img src="https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind,vite&amp;perline=9" alt="Technology icons">
-
-React · Next.js · React Native · HTML5 · CSS3 · Tailwind CSS · Vite · React Router · shadcn/ui · Radix UI
-
-### Backend & APIs
-<img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,spring,fastapi&amp;perline=9" alt="Technology icons">
-
-Node.js · Express.js · NestJS · Spring Boot · FastAPI · Uvicorn · REST APIs · Axios · Swagger / OpenAPI
-
-### Databases & persistence
-<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis&amp;perline=9" alt="Technology icons">
-
-PostgreSQL · MySQL · MongoDB · Redis · SQLAlchemy · Alembic · ORM · Relational Modeling · Database Migrations
-
-### DevOps & quality
-<img src="https://skillicons.dev/icons?i=docker,kubernetes,linux,githubactions,git,github,jest&amp;perline=9" alt="Technology icons">
-
-Docker · Kubernetes · Linux · GitHub Actions · CI/CD · Git · GitHub · Jest · Pytest · ESLint · Unit & Integration Testing
-
-<details>
-<summary><strong>More tools & engineering practices</strong></summary>
-
-- **Design:** UI/UX · Interface Prototyping · Design Systems · Component-driven Design · Responsive Design · Accessibility
-- **Software engineering:** Modular Architecture · API Contracts · Data Validation · Error Handling · Server-side Pagination · Technical Documentation
-- **Geospatial & visualization:** Leaflet · React Leaflet · OpenStreetMap · Recharts
-- **Tooling:** npm · VS Code
-
-</details>
 
 ## 04 / Cybersecurity
 
