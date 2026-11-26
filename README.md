@@ -3,7 +3,7 @@
 </p>
 
 <h1 align="center">Laysla Maximiano</h1>
-<p align="center"><strong>Full Stack Developer</strong> &nbsp; / &nbsp; Computer Science</p>
+<p align="center"><strong>Full Stack Developer</strong></p>
 <p align="center"><code>software.engineering</code> &nbsp; <code>ui.ux</code> &nbsp; <code>cybersecurity</code></p>
 <p align="center"><a href="#03--selected-work">Projects</a> · <a href="#02--technical-toolkit">Tech Stack</a> · <a href="#04--cybersecurity">Cybersecurity</a></p>
 
@@ -11,7 +11,7 @@
 
 ## 01 / About me
 
-**Full Stack Developer** · Ciência da Computação — Bacharelado
+**Ciência da Computação — Bacharelado**
 
 > **Transformo complexidade em software funcional, intuitivo e seguro.**
 
@@ -44,6 +44,12 @@ Minha atuação conecta engenharia de software, design e cybersecurity. Desenvol
 - **Tooling:** npm · VS Code
 
 </details>
+
+### Architecture in motion
+
+<p align="center"><img src="./assets/architecture-flow.svg" width="100%" alt="Conceptual technology map connecting web and mobile clients, application APIs, persistence, identity and infrastructure"></p>
+
+<sub>Mapa conceitual das camadas e tecnologias; não representa um sistema implantado.</sub>
 
 ## 03 / Selected work
 
@@ -105,4 +111,6 @@ Segurança incorporada ao ciclo de desenvolvimento, com foco em identidade digit
   <img src="./assets/engineering-signature.svg" alt="Build with purpose. Design with clarity. Secure by design." width="100%">
 </p>
 
-<p align="center"><sub>Brazil · Software Engineering · Design · Cybersecurity</sub></p>
+## 05 / Connect
+
+<p align="center"><a href="https://github.com/LalaGinger">GitHub / LalaGinger</a> · Brazil</p>
